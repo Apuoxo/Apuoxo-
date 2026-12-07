@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "status": "idle",
-  "last_worker": "2026-12-06T18:53:47.917885+00:00",
+  "last_worker": "2026-12-07T00:47:31.515860+00:00",
   "last_task": "memory-revision-001",
   "last_result": "results/memory-revision-001.json",
   "completed": 11,
